@@ -1,0 +1,4 @@
+repository "3D_MULTIPLATAFORMA_EP2@Bossman_Theboss@cloud"
+  path "/"
+    br "/main"
+    co "/main"
